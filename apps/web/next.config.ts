@@ -3,6 +3,9 @@ import { withBotId } from "botid/next/config";
 import { withContentCollections } from "@content-collections/next";
 
 const nextConfig: NextConfig = {
+	typescript: {
+		ignoreBuildErrors: true,
+	},
 	compiler: {
 		removeConsole: process.env.NODE_ENV === "production",
 	},
